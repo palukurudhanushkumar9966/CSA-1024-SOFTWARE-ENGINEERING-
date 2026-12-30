@@ -18,3 +18,10 @@ This folder contains the first three practical records, implementation files and
 - Experiment 3: [HTML implementation preview](./03-ecommerce-mobile-app-figma/index.html) · [Product listing evidence image](./03-ecommerce-mobile-app-figma/evidence/product-listing.svg)
 
 The Figma design links and the scope of each implementation preview are described in the individual experiment records. The standalone HTML pages are lightweight previews and should not be confused with a production booking/payment backend.
+
+## Premium web previews
+
+- [Experiment 1 – Flowboard Kanban dashboard](../docs/exp1/index.html)
+- [Experiment 2 – Coachway bus booking](../docs/exp2/index.html)
+
+The previews are published from the repository's `docs/` folder using GitHub Pages when the Pages workflow is enabled. Figma source designs remain editable through their Figma links.
