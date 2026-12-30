@@ -18,3 +18,8 @@ This repository contains the first three practical records based on the Saveetha
 - GitHub – version control and practical documentation
 
 Each experiment includes its aim, problem statement, tools, theory, procedure, output/evidence links, result and viva voce questions. Actual stakeholder approval is not claimed where no feedback was supplied.
+
+
+## Lab Experiments 1–3
+
+See the [Lab Experiments folder](./lab%20experiments/README.md) for the practical records, implementation previews and evidence images for Experiments 1–3.
