@@ -30,3 +30,10 @@ See the [Lab Experiments folder](./lab%20experiments/README.md) for the practica
 - [Experiment 3 – Goodcart e-commerce](docs/exp3/index.html)
 
 GitHub Pages deployment is configured through [deploy-pages.yml](.github/workflows/deploy-pages.yml).
+
+## Figma Make files
+
+- [Mileway – Figma Make](https://www.figma.com/make/jGVpSdZwCnDq0yrvowyiSI)
+- [Goodcart – Figma Make](https://www.figma.com/make/wzNJo7eD8G6sfAtW8nBm4Q)
+
+Figma imported the repository sources into these files, but its code agent and published previews were not verified because the Figma usage limit was reached.
