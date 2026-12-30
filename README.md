@@ -23,3 +23,10 @@ Each experiment includes its aim, problem statement, tools, theory, procedure, o
 ## Lab Experiments 1–3
 
 See the [Lab Experiments folder](./lab%20experiments/README.md) for the practical records, implementation previews and evidence images for Experiments 1–3.
+
+## Premium experiment websites
+
+- [Experiment 1 – Flowboard Kanban dashboard](docs/exp1/index.html)
+- [Experiment 2 – Coachway bus booking](docs/exp2/index.html)
+
+GitHub Pages deployment is configured through [deploy-pages.yml](.github/workflows/deploy-pages.yml).
