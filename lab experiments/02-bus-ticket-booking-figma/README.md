@@ -79,3 +79,9 @@ Open `index.html` in a modern web browser. No build tools or package installatio
 - [Browse the source in GitHub](../../docs/exp2/)
 
 The website follows the latest Mileway desktop home/search direction and includes responsive journey search, route discovery, offers and a manage-trips dialog. Search results are sample data; live operator inventory, seat locking, payment and booking services are not connected.
+
+## Visual evidence
+
+![Mileway home and search evidence](evidence/mileway-home.svg)
+
+[Open the evidence graphic](evidence/mileway-home.svg). It is a documentation illustration aligned to the current Figma home frame, not a screenshot export.
