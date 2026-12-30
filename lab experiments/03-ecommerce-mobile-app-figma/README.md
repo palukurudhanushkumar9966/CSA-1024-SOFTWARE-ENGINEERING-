@@ -94,3 +94,7 @@ The website follows the latest Goodcart mobile direction and includes home, prod
 ![Goodcart product catalogue evidence](evidence/goodcart-catalog.svg)
 
 [Open the evidence graphic](evidence/goodcart-catalog.svg). It is a documentation illustration aligned to the current Figma home/catalogue frames, not a screenshot export.
+
+## Figma Make import
+
+[Open the imported Goodcart Figma Make file](https://www.figma.com/make/wzNJo7eD8G6sfAtW8nBm4Q). The repository was imported into a new Figma Make file. Figma reported that its code agent did not run and preview/publishing were not verified because the Figma usage limit was reached. Open the file to continue setup and publish it from Figma.
