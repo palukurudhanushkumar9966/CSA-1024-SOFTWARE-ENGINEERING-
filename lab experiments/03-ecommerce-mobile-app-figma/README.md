@@ -79,3 +79,12 @@ Open `index.html` in a modern web browser. No build tools or package installatio
 ## Evidence scope
 
 The included image records the implemented product-listing screen. The other Figma screens (product details, cart, checkout and order confirmation) are represented in the linked Figma prototype; the standalone HTML preview does not implement the full checkout flow.
+
+
+## Current Figma design and premium website
+
+- [Open current Goodcart Figma design](https://www.figma.com/design/uGBzwMOp0YgilfkXPKeYLA)
+- [Open the premium Goodcart website preview](../../docs/exp3/index.html)
+- [Browse the source in GitHub](../../docs/exp3/)
+
+The website follows the latest Goodcart mobile direction and includes home, product listing, product details, shopping bag, checkout and order confirmation screens. The order flow is a demonstration only; no payment or delivery service is connected.
