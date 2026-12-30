@@ -6,10 +6,10 @@
 **Tool:** Jira Software
 
 ## Aim
-To create a Kanban board in Jira with To Do, In Progress, In Review and Done columns, add sample tasks, and move the tasks across the workflow.
+To create a Kanban board in Jira, add sample tasks and move them across workflow columns to simulate project progress.
 
 ## Problem statement
-Create a Kanban board to visualize project tasks. Add at least five sample tasks and move them across the columns to simulate the workflow.
+Create a Kanban board with To Do, In Progress and Done columns, add at least five sample tasks and move tasks across the columns to simulate a workflow.
 
 ## Software / tools required
 - Jira Software Cloud
@@ -17,56 +17,55 @@ Create a Kanban board to visualize project tasks. Add at least five sample tasks
 - Atlassian account
 
 ## Theory
-Kanban is a visual method of managing work. Tasks are represented by cards and arranged in columns that represent workflow stages. It helps the team visualize work, limit work in progress, identify bottlenecks and continuously improve the process. Unlike Scrum, Kanban supports a continuous flow and does not require fixed-length sprints.
+Kanban is a visual method for managing work. Tasks are represented as cards and arranged in columns representing workflow stages. It helps teams visualize work, manage work in progress, identify bottlenecks and improve delivery continuously. Kanban uses a continuous flow rather than fixed-length sprints.
 
-## Proposed project configuration
-- Project name: Task Management Board
-- Project type: Team-managed Kanban
-- Workflow: To Do → In Progress → In Review → Done
-- Work types: Epic, Feature, Task, Story and Bug
-- Sample work items: Disabled
+## Project and board
+The accessible Jira project used for this practical is **My Kanban Project (KAN)**. It already has a Kanban board and workflow statuses To Do, In Progress, In Review and Done.
 
-## Sample work items and intended final status
+- [Open Jira project board](https://palukurudhanushkumar9966.atlassian.net/jira/software/projects/KAN/boards)
+- [Open Jira project](https://palukurudhanushkumar9966.atlassian.net/plugins/servlet/project-config/KAN/details)
 
-| Task | Final status |
-|---|---|
-| Restaurant Listing | To Do |
-| Add Food to Cart | To Do |
-| User Registration | In Progress |
-| Payment Integration | Done |
-| Design Login Page | Done |
-| Collect Project Requirements | To Do |
-| Design UI Mockups | To Do |
+## Work items created
+
+| Jira key | Task | Final status |
+|---|---|---|
+| [KAN-4](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-4) | Restaurant Listing | To Do |
+| [KAN-5](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-5) | Add Food to Cart | To Do |
+| [KAN-6](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-6) | User Registration | In Progress |
+| [KAN-7](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-7) | Payment Integration | Done |
+| [KAN-8](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-8) | Design Login Page | Done |
+| [KAN-9](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-9) | Collect Project Requirements | To Do |
+| [KAN-10](https://palukurudhanushkumar9966.atlassian.net/browse/KAN-10) | Design UI Mockups | To Do |
 
 ## Procedure
-1. Sign in to Jira at https://id.atlassian.com/login.
-2. Create a Kanban project named **Task Management Board** and select the team-managed project template.
-3. Configure the workflow columns as To Do, In Progress, In Review and Done.
-4. Add the seven sample tasks listed above.
+1. Sign in to Jira using the Atlassian account.
+2. Open the existing Kanban project and its board.
+3. Check the workflow columns: To Do, In Progress, In Review and Done.
+4. Create seven sample Task issues with meaningful descriptions and acceptance criteria.
 5. Move User Registration to In Progress.
-6. Move Design Login Page to In Review and then to Done.
-7. Move Payment Integration to Done.
+6. Move Payment Integration to Done.
+7. Move Design Login Page to In Review and then to Done to demonstrate movement through the review stage.
 8. Keep Restaurant Listing, Add Food to Cart, Collect Project Requirements and Design UI Mockups in To Do.
-9. Verify that each task appears in its intended final column.
+9. Verify the final status of each issue using its Jira issue page.
 
-## Expected output
-A Jira Kanban board containing seven sample tasks distributed across the workflow stages. The board should show pending, active and completed work.
+## Output
+Seven Jira tasks were created. Their final statuses are four in To Do, one in In Progress and two in Done. Design Login Page was moved through In Review before reaching Done.
 
 ## Result
-The required Kanban workflow and sample task arrangement are documented. The live Jira board has not yet been created in this account: the connected Jira workspace currently exposes an existing project named **My Kanban Project**, and creating a separate project named **Task Management Board** is not available through the current Jira permissions. No existing project was modified without confirmation.
+Thus, a Jira Kanban workflow was used to create and visualize seven project tasks and simulate their movement through the workflow.
 
 ## Viva voce questions
 **1. What is Kanban?**  
-A visual workflow-management method that uses a board, columns and cards to show work status.
+A visual method for managing continuous work using cards and workflow columns.
 
 **2. What is a WIP limit?**  
-The maximum number of work items allowed in a workflow column at one time.
+The maximum number of work items allowed in a workflow stage at one time.
 
 **3. How does Kanban differ from Scrum?**  
-Kanban uses continuous flow, whereas Scrum organizes work into fixed-length sprints.
+Kanban uses continuous flow, while Scrum organizes work into fixed-length sprints.
 
-**4. What are lead time and cycle time?**  
-Lead time is the time from a request to delivery. Cycle time is the time from starting work to completion.
+**4. What is cycle time?**  
+The time from starting work on an item until it is completed.
 
-**5. Name two reports available on a Jira Kanban board.**  
+**5. Name two Kanban reports.**  
 Cumulative Flow Diagram and Control Chart.
