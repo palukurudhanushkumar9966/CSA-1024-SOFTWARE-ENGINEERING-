@@ -69,3 +69,14 @@ The time from starting work on an item until it is completed.
 
 **5. Name two Kanban reports.**  
 Cumulative Flow Diagram and Control Chart.
+
+## Evidence visuals
+
+The following documentation visuals are based on the current Jira issue records for KAN-4 through KAN-10. They are generated summary graphics, not screenshots captured from the Jira interface:
+
+- [Kanban board overview](evidence/board-overview.svg)
+- [Work item register](evidence/task-register.svg)
+
+## Premium web companion
+
+[Open the Flowboard Experiment 1 site](../../docs/exp1/index.html). The site summarizes the seven experiment tasks and links each card to its Jira issue. Jira remains the source of truth.
