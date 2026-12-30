@@ -70,3 +70,12 @@ Open `index.html` in a modern web browser. No build tools or package installatio
 ## Figma design
 
 [Open the editable Coachway Figma design](https://www.figma.com/design/Lv1bDGTA5ioFocR50n9csr). The repository website is a separately coded implementation preview; it is not a Figma-hosted publish URL.
+
+
+## Current Figma design and premium website
+
+- [Open current Mileway Figma design](https://www.figma.com/design/Lv1bDGTA5ioFocR50n9csr)
+- [Open the premium Mileway website preview](../../docs/exp2/index.html)
+- [Browse the source in GitHub](../../docs/exp2/)
+
+The website follows the latest Mileway desktop home/search direction and includes responsive journey search, route discovery, offers and a manage-trips dialog. Search results are sample data; live operator inventory, seat locking, payment and booking services are not connected.
