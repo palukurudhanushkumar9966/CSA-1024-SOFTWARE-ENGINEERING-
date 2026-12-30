@@ -62,3 +62,11 @@ The folder also includes a runnable, responsive HTML/CSS/JavaScript implementati
 ## Run locally
 
 Open `index.html` in a modern web browser. No build tools or package installation are required. Use the Search available buses button to reveal the sample result.
+
+## Premium web companion
+
+[Open the Coachway premium bus-booking preview](../../docs/exp2/index.html). It includes a responsive home/search experience and sample journey results. The search results are demonstration data; there is no live bus inventory, seat reservation, payment gateway or booking backend.
+
+## Figma design
+
+[Open the editable Coachway Figma design](https://www.figma.com/design/Lv1bDGTA5ioFocR50n9csr). The repository website is a separately coded implementation preview; it is not a Figma-hosted publish URL.
