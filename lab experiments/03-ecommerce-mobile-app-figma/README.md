@@ -65,3 +65,17 @@ Click Share, set link access to Can view or Can comment, and send the link.
 
 **5. Name two usability principles applied.**  
 Consistency of layout and visible navigation with clear call-to-action buttons.
+
+## Implementation and visual evidence
+
+The folder also includes a runnable, responsive HTML/CSS/JavaScript implementation preview in [index.html](./index.html). It displays the Shoploop promotional banner and four product cards, and the Add to bag buttons update the bag count. The Figma file remains the editable six-screen design prototype; this HTML page is a lightweight browser implementation preview of the product-listing experience.
+
+![Shoploop product listing implementation preview](./evidence/product-listing.svg)
+
+## Run locally
+
+Open `index.html` in a modern web browser. No build tools or package installation are required. Click Add to bag to test the interactive bag counter.
+
+## Evidence scope
+
+The included image records the implemented product-listing screen. The other Figma screens (product details, cart, checkout and order confirmation) are represented in the linked Figma prototype; the standalone HTML preview does not implement the full checkout flow.
