@@ -88,3 +88,9 @@ The included image records the implemented product-listing screen. The other Fig
 - [Browse the source in GitHub](../../docs/exp3/)
 
 The website follows the latest Goodcart mobile direction and includes home, product listing, product details, shopping bag, checkout and order confirmation screens. The order flow is a demonstration only; no payment or delivery service is connected.
+
+## Visual evidence
+
+![Goodcart product catalogue evidence](evidence/goodcart-catalog.svg)
+
+[Open the evidence graphic](evidence/goodcart-catalog.svg). It is a documentation illustration aligned to the current Figma home/catalogue frames, not a screenshot export.
