@@ -52,3 +52,13 @@ The Prototyping model, and also evolutionary or incremental models.
 
 **5. What is the difference between a wireframe and a mock-up?**  
 A wireframe is a low-fidelity layout; a mock-up is a high-fidelity static visual design.
+
+## Implementation and visual evidence
+
+The folder also includes a runnable, responsive HTML/CSS/JavaScript implementation preview in [index.html](./index.html). It includes the Coachway landing/search interface and a working Search buses action that reveals a sample available-bus result. The Figma design link above is the editable design artifact; this HTML page is a browser implementation preview.
+
+![Coachway bus booking home and search implementation preview](./evidence/home-search.svg)
+
+## Run locally
+
+Open `index.html` in a modern web browser. No build tools or package installation are required. Use the Search available buses button to reveal the sample result.
