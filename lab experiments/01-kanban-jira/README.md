@@ -76,6 +76,7 @@ The following documentation visuals are based on the current Jira issue records 
 
 - [Kanban board overview](evidence/board-overview.svg)
 - [Work item register](evidence/task-register.svg)
+- [KAN-8 workflow path](evidence/workflow-path.svg)
 
 ## Premium web companion
 
