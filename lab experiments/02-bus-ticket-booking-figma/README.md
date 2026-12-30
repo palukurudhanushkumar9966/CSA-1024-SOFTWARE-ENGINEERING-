@@ -85,3 +85,7 @@ The website follows the latest Mileway desktop home/search direction and include
 ![Mileway home and search evidence](evidence/mileway-home.svg)
 
 [Open the evidence graphic](evidence/mileway-home.svg). It is a documentation illustration aligned to the current Figma home frame, not a screenshot export.
+
+## Figma Make import
+
+[Open the imported Mileway Figma Make file](https://www.figma.com/make/jGVpSdZwCnDq0yrvowyiSI). The repository was imported into a new Figma Make file. Figma reported that its code agent did not run and preview/publishing were not verified because the Figma usage limit was reached. Open the file to continue setup and publish it from Figma.
