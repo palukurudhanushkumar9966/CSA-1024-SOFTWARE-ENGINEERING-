@@ -6,37 +6,36 @@
 **Tool:** Figma
 
 ## Aim
-To sketch and build a simple clickable prototype of a Bus Ticket Booking System containing a Login screen and a Home/Search screen.
+To sketch and build a simple clickable prototype of a Bus Ticket Booking System with a Login screen and a Home/Search screen.
 
 ## Problem statement
 Sketch a simple prototype of a Bus Ticket Booking System using Figma.
 
 ## Software / tools required
-- Figma
+- Figma (browser or desktop app)
 - Web browser
 
 ## Theory
-A prototype is an early simplified model of a software product used to collect feedback before full development. A low-fidelity prototype focuses on layout, while a high-fidelity prototype includes visual styling and interactions. Figma uses frames as screen-sized artboards. Prototype interactions connect elements to destination frames and allow the navigation flow to be previewed.
+A prototype is an early simplified model of a software product used to collect feedback before development. A low-fidelity prototype focuses on layout, while a high-fidelity prototype includes visual styling and interactions. Figma uses Frames as artboards. In Prototype mode, elements can be connected to destination frames and previewed.
 
 ## Procedure
 1. Open Figma and create a new design file.
-2. Create a desktop-sized design canvas containing two screens.
-3. Design the Login screen with the title **Bus Ticket Booking / Coachway**, username or email field, password field and Login button.
-4. Design the Home/Search screen with From, To and Travel Date fields and a Search Buses button.
-5. In Prototype mode, connect the Login button to the Home/Search screen.
-6. Use Present mode to test the navigation.
+2. Create a desktop-sized canvas for the booking interface.
+3. Design the Login screen with the title Bus Ticket Booking, Username, Password and Login button.
+4. Create the Home/Search screen with From, To, Travel Date and Search Buses button.
+5. In Prototype mode, connect the Login button to the Home/Search frame using On Click → Navigate To.
+6. Preview and test the navigation flow.
 
-## Screens and prototype
-- [Open the Bus Ticket Booking Figma design](https://www.figma.com/design/Lv1bDGTA5ioFocR50n9csr)
-- Screen 1: Login – email/username, password and Login button.
-- Screen 2: Home/Search – origin, destination, travel date and Search Buses button.
-- Prototype connection: Login → Home/Search.
+## Output – Figma prototype
+[Open the Coachway Bus Ticket Booking Figma design](https://www.figma.com/design/Lv1bDGTA5ioFocR50n9csr)
 
-## Expected output
-A Figma design containing a Login screen and a Home/Search screen, with the Login button connected to the Home/Search screen.
+The design contains:
+- **Login screen:** Coachway branding, username/email field, password field and Login button.
+- **Home/Search screen:** From, To and Travel Date fields with a Search Buses button.
+- **Navigation:** Login button → Home/Search screen.
 
 ## Result
-The two-screen Bus Ticket Booking prototype was created in Figma with editable design layers and a Login-to-Home navigation interaction.
+Thus, a two-screen Bus Ticket Booking prototype was created in Figma with editable design layers and a Login-to-Home navigation interaction.
 
 ## Viva voce questions
 **1. What is a prototype?**  
@@ -46,7 +45,7 @@ An early working model of a system used to understand and validate requirements.
 A container or artboard of a fixed size in which UI elements are placed.
 
 **3. How are two screens linked in Figma?**  
-In Prototype mode, connect an element to a destination frame and choose an interaction such as On Click → Navigate To.
+In Prototype mode, connect an element to the destination frame and choose On Click → Navigate To.
 
 **4. Which SDLC model uses prototyping?**  
 The Prototyping model, and also evolutionary or incremental models.
