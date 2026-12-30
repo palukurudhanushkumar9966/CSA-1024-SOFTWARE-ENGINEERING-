@@ -26,7 +26,7 @@ See the [Lab Experiments folder](./lab%20experiments/README.md) for the practica
 
 ## Premium experiment websites
 
-- [Experiment 1 – Flowboard Kanban dashboard](docs/exp1/index.html)
-- [Experiment 2 – Coachway bus booking](docs/exp2/index.html)
+- [Experiment 2 – Mileway bus booking](docs/exp2/index.html)
+- [Experiment 3 – Goodcart e-commerce](docs/exp3/index.html)
 
 GitHub Pages deployment is configured through [deploy-pages.yml](.github/workflows/deploy-pages.yml).
