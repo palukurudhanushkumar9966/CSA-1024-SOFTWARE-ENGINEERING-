@@ -6,10 +6,10 @@
 **Tool:** Figma
 
 ## Aim
-To design an interactive prototype of an E-Commerce mobile application using Figma so stakeholders can review the interface and provide feedback.
+To design an interactive prototype of an E-Commerce mobile application so stakeholders can review the interface and provide feedback.
 
 ## Problem statement
-Stakeholders have conflicting views on the user interface design for an E-Commerce mobile app. Create a prototype using Figma to discuss the design with stakeholders and obtain feedback and approval.
+Stakeholders have conflicting views on the user interface design for an E-Commerce mobile app. Create a prototype using Figma to discuss the design with stakeholders and obtain feedback.
 
 ## Software / tools required
 - Figma
@@ -17,41 +17,38 @@ Stakeholders have conflicting views on the user interface design for an E-Commer
 - Figma Mirror / mobile preview (optional)
 
 ## Theory
-A prototype provides stakeholders with a common visual model to review when they disagree about an interface. A typical e-commerce flow is Home → Product Listing → Product Details → Cart → Checkout → Order Confirmation. Components provide reusable UI elements, Auto Layout maintains consistent spacing, and Figma comments and sharing support stakeholder review. Feedback can be incorporated through iteration.
+A prototype provides stakeholders with a shared visual model to review. A typical e-commerce flow is Home → Product Listing → Product Details → Cart → Checkout → Order Confirmation. Components support reuse, Auto Layout maintains consistent spacing, and Figma comments and sharing support stakeholder review. Feedback can be incorporated through iteration.
 
 ## Procedure
 1. Create a new Figma design file.
-2. Create separate mobile frames for the application screens.
-3. Design the Home screen with application branding, search, categories and featured products.
+2. Create mobile frames for the app screens.
+3. Design the Home screen with branding, search, categories and featured products.
 4. Design the Product Listing screen with product cards, prices and ratings.
-5. Design the Product Details screen with product image area, name, description, price, rating and Add to Cart action.
-6. Design the Shopping Cart screen with selected product, quantity, price and total amount.
+5. Design the Product Details screen with product image area, name, description, price and Add to Cart action.
+6. Design the Shopping Cart screen with selected product, quantity and total.
 7. Design the Checkout screen with delivery address, payment method and order summary.
-8. Design the Order Confirmation screen with confirmation message, order ID and estimated delivery.
-9. Connect the screens in Prototype mode and test the flow in Present mode.
-10. Share the prototype with stakeholders, record comments, update the design and capture final screenshots.
+8. Design the Order Confirmation screen with a confirmation message, order ID and delivery information.
+9. Connect the frames in Prototype mode and test the flow in Present mode.
+10. Share the design with stakeholders, collect comments, revise the interface and capture final evidence.
 
-## Figma prototype
-[Open the E-Commerce Mobile App Figma design](https://www.figma.com/design/uGBzwMOp0YgilfkXPKeYLA)
+## Output – Figma prototype
+[Open the Shoploop E-Commerce Mobile App Figma design](https://www.figma.com/design/uGBzwMOp0YgilfkXPKeYLA)
 
-## Screens and navigation
+The prototype contains six editable mobile frames:
 1. Home – branding, search, categories and featured products.
 2. Product Listing – product cards, prices and ratings.
-3. Product Details – product description, price and Add to Cart.
+3. Product Details – product information and Add to Cart.
 4. Shopping Cart – selected item, quantity and total.
 5. Checkout – delivery address, payment method and order summary.
-6. Order Confirmation – confirmation, order ID and estimated delivery.
+6. Order Confirmation – confirmation message and order reference.
 
-Navigation: Home → Product Listing → Product Details → Shopping Cart → Checkout → Order Confirmation → Home.
+Navigation flow: Home → Product Listing → Product Details → Shopping Cart → Checkout → Order Confirmation → Home.
 
 ## Stakeholder feedback
-The design file is prepared for stakeholder review. Add comments through Figma Share / Can comment, then record actual stakeholder suggestions and the resulting revisions here. No stakeholder approval is claimed until comments have been received.
-
-## Expected output
-Mobile frames for Home, Product Listing, Product Details, Cart, Checkout and Order Confirmation. The screens are connected in Prototype mode and the flow can be tested in Present mode. A shareable prototype link is available for stakeholder comments.
+The design is available for stakeholder review. Share the Figma file with Can view or Can comment permission. Record the actual stakeholder comments and the revisions made here. Stakeholder approval is not claimed until feedback is received.
 
 ## Result
-The six-screen e-commerce mobile app prototype was created in Figma with editable layers and connected navigation for stakeholder review. Actual stakeholder feedback and approval remain to be recorded.
+Thus, a six-screen E-Commerce mobile app prototype was created in Figma with editable design layers and a connected shopping navigation flow, ready for stakeholder review.
 
 ## Viva voce questions
 **1. Why is prototyping useful when stakeholders disagree?**  
@@ -64,7 +61,7 @@ A feature that arranges child elements with automatic spacing and resizing.
 A reusable design element; instances can share updates from the main component.
 
 **4. How do you share a Figma prototype?**  
-Click Share, set link access to can view or can comment, and send the link.
+Click Share, set link access to Can view or Can comment, and send the link.
 
 **5. Name two usability principles applied.**  
 Consistency of layout and visible navigation with clear call-to-action buttons.
